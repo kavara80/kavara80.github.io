@@ -2,14 +2,14 @@
    sw.js — offline shell
    Hanya didaftarkan di production (https), lihat main.js
    ========================================================= */
-var CACHE = "kavara-portfolio-v9";
+var CACHE = "kavara-portfolio-v10";
 
 var SHELL = [
   "./",
   "index.html",
-  "css/style.css?v=9",
-  "js/main.js?v=9",
-  "js/i18n.js?v=9",
+  "css/style.css?v=10",
+  "js/main.js?v=10",
+  "js/i18n.js?v=10",
   "manifest.webmanifest",
   "assets/favicon.svg",
   "assets/icon-192.png",
@@ -23,9 +23,11 @@ var SHELL = [
   "assets/fonts/LEMONMILK-Regular.otf",
   "assets/fonts/LEMONMILK-Medium.otf",
   "assets/fonts/LEMONMILK-Bold.otf",
-  "assets/projects/wedding-edit.svg",
-  "assets/projects/wedding-video.svg",
-  "assets/projects/graphic-design.svg"
+  "assets/projects/graphic-design.svg",
+  "assets/projects/wedding-cinematic.jpg",
+  "assets/projects/wedding-cinematic-poster.jpg",
+  "assets/projects/yoss.jpg",
+  "assets/projects/yoss-poster.jpg"
 ];
 
 self.addEventListener("install", function (event) {

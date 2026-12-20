@@ -511,7 +511,7 @@
 
     if (videoUrl && modalVideo) {
       if (modalImg) modalImg.hidden = true;
-      modalVideo.appendChild(buildVideo(videoUrl, title ? title.textContent : "", img ? img.getAttribute("src") : ""));
+      modalVideo.appendChild(buildVideo(videoUrl, title ? title.textContent : "", img ? (img.getAttribute("data-poster") || img.getAttribute("src")) : ""));
       modalVideo.hidden = false;
     } else {
       if (modalImg) {

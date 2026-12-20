@@ -63,7 +63,8 @@ yang memang hanya didaftarkan di HTTPS).
 | `assets/avatar.jpg` | Foto profil baru (rasio 1:1) |
 | `assets/reel-poster.jpg` | Poster kartu showreel (rasio 4:5, misal 720×900) |
 | `assets/cv.pdf` | CV terbaru (nama file tetap) |
-| `assets/projects/*.svg` | Screenshot project (rasio 8:5, misal 800×500) |
+| `assets/projects/*.jpg` / `*.svg` | Thumbnail project (rasio 8:5, misal 1600×1000 atau 800×500) |
+| `assets/videos/*.mp4` | Video lokal portfolio (`data-video` di kartu, lihat bawah) |
 | `assets/og-image.jpg` | Gambar share 1200×630 |
 | `WEB3FORMS_KEY` | Access key dari web3forms.com (opsional) |
 
@@ -111,7 +112,24 @@ Begitu `data-video` dipasang:
 - Video otomatis berhenti saat modal ditutup.
 
 Thumbnail tetap butuh gambar sebagai poster — pakai frame menarik dari videonya
-(1600×1000, JPG, di bawah ~300 KB).
+(1600×1000, JPG, di bawah ~400 KB). Untuk poster 16:9 di player modal, tambahkan
+`data-poster` berisi gambar 1280×720 (opsional; kalau tidak ada, thumbnail 8:5
+yang dipakai):
+
+```html
+<img src="assets/projects/nama.jpg" data-poster="assets/projects/nama-poster.jpg"
+     alt="Deskripsi" loading="lazy" width="1600" height="1000" />
+```
+
+Contoh video lokal yang sudah terpasang:
+
+| Kartu | File | Ukuran |
+|---|---|---|
+| Wedding Video Editing | `assets/videos/wedding-cinematic.mp4` (16,6 dtk, 1080p) | ~8,8 MB |
+| Wedding Videography | `assets/videos/yoss.mp4` (21,9 dtk, 1080p) | ~13 MB |
+
+File asli sebelum dikompres disimpan di luar repo
+(`~/Documents/kavara80-video-originals/`), tidak ikut ter-push.
 
 #### File video lokal (`assets/videos/`)
 
@@ -122,7 +140,7 @@ file di `assets/videos/`. Batasan teknis:
 |---|---|---|
 | Maks. per file (GitHub) | **100 MB** (keras) | di atas itu push ditolak |
 | Rekomendasi per file | **≤ 20–30 MB** | biar cepat dibuka di HP |
-| Total repo (Pages) | **< 1 GB** | repo sekarang ~2 MB, masih lega |
+| Total repo (Pages) | **< 1 GB** | repo sekarang ~24 MB, masih lega |
 | Bandwidth Pages | 100 GB/bulan (soft) | 30 MB × 3.000 tayangan |
 
 Kompres dulu supaya tidak kebesaran:
@@ -242,9 +260,9 @@ di bagian atas `css/style.css`.
 CSS/JS di-*cache* oleh service worker, jadi setiap kali mengubah
 `css/style.css` atau file di `js/`:
 
-1. Naikkan angka versi di `index.html` — `css/style.css?v=5` → `?v=6`
+1. Naikkan angka versi di `index.html` — `css/style.css?v=9` → `?v=10`
    (sama untuk `js/i18n.js` dan `js/main.js`).
-2. Naikkan `CACHE = "kavara-portfolio-v5"` di `sw.js` → `v6`.
+2. Naikkan `CACHE = "kavara-portfolio-v9"` di `sw.js` → `v10`.
 3. Kalau ada aset gambar/font baru, tambahkan juga ke array `SHELL` di `sw.js`.
 
 Kalau langkah ini dilewati, pengunjung lama bisa melihat campuran CSS lama
