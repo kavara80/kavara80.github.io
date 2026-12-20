@@ -35,7 +35,8 @@ yang memang hanya didaftarkan di HTTPS).
 │   ├── icon-192.png        # ikon PWA / iOS
 │   ├── icon-512.png
 │   ├── og-image.jpg        # 1200×630 (share preview)
-│   └── projects/           # thumbnail 800×500
+│   ├── projects/           # thumbnail 800×500
+│   └── videos/             # video lokal (mp4/webm/mov), lihat panduan di bawah
 ├── manifest.webmanifest
 ├── sw.js                   # service worker (offline shell)
 ├── robots.txt
@@ -80,23 +81,28 @@ Duplikat satu `<article class="card">` di `index.html`, sesuaikan `data-category
 
 ### Portofolio video
 
-Video **jangan** di-commit ke repo (repo GitHub Pages cepat membengkak).
-Upload ke YouTube / Vimeo (bisa *unlisted*), lalu tambahkan atribut
-`data-video` di `<article class="card">`:
+Ada dua cara: **link YouTube/Vimeo** atau **file video lokal** di
+`assets/videos/`. Keduanya cukup ditandai dengan atribut `data-video`
+di `<article class="card">`:
 
 ```html
+<!-- link -->
 <article class="card reveal" data-category="video"
          data-video="https://youtu.be/XXXXXXXXXXX">
+
+<!-- file lokal -->
+<article class="card reveal" data-category="video"
+         data-video="assets/videos/wedding-highlight.mp4">
 ```
 
-Format link yang dikenali otomatis:
+Format yang dikenali otomatis:
 
-| Sumber | Contoh |
+| Sumber | Contoh / lokasi |
 |---|---|
 | YouTube | `https://youtu.be/XXXXXXXXXXX` atau `https://www.youtube.com/watch?v=XXXXXXXXXXX` |
 | YouTube Shorts | `https://youtube.com/shorts/XXXXXXXXXXX` |
 | Vimeo | `https://vimeo.com/123456789` |
-| File lokal | `assets/videos/nama-file.mp4` (`.mp4` / `.webm` / `.mov`) |
+| File lokal | `assets/videos/nama-file`.mp4` (`.mp4` / `.m4v` / `.webm` / `.mov`) |
 
 Begitu `data-video` dipasang:
 
@@ -107,8 +113,41 @@ Begitu `data-video` dipasang:
 Thumbnail tetap butuh gambar sebagai poster — pakai frame menarik dari videonya
 (1600×1000, JPG, di bawah ~300 KB).
 
-> Untuk file lokal, taruh di `assets/videos/` dan pastikan ukurannya wajar
-> (idealnya < 10 MB). Kalau lebih besar, pakai YouTube/Vimeo saja.
+#### File video lokal (`assets/videos/`)
+
+Buat video **tidak boleh diunggah ke YouTube** (misal klien minta privat), taruh
+file di `assets/videos/`. Batasan teknis:
+
+| Batas | Nilai | Catatan |
+|---|---|---|
+| Maks. per file (GitHub) | **100 MB** (keras) | di atas itu push ditolak |
+| Rekomendasi per file | **≤ 20–30 MB** | biar cepat dibuka di HP |
+| Total repo (Pages) | **< 1 GB** | repo sekarang ~2 MB, masih lega |
+| Bandwidth Pages | 100 GB/bulan (soft) | 30 MB × 3.000 tayangan |
+
+Kompres dulu supaya tidak kebesaran:
+
+- **HandBrake** (gratis, GUI): preset *Fast 1080p30* → tab Video:
+  *Encoder* H.264, *RF 24–28*, *Preset* Fast, *Web Optimized* ✔.
+- **ffmpeg** (kalau ada):
+
+```bash
+ffmpeg -i input.mov -c:v libx264 -preset slow -crf 24 -vf "scale='min(1920,iw)':-2" \
+       -c:a aac -b:a 128k -movflags +faststart assets/videos/nama-file.mp4
+```
+
+Tips:
+
+- Usahakan **MP4 (H.264 + AAC)** — paling aman di semua browser & HP.
+- `-movflags +faststart` (HandBrake: *Web Optimized*) bikin video bisa langsung
+  diputar tanpa download penuh.
+- Nama file pakai huruf kecil + tanda strip, tanpa spasi (`wedding-highlight.mp4`).
+- Video lokal **tidak** di-cache service worker (sengaja) — jadi selalu mutakhir
+  dan tidak memenuhi penyimpanan browser.
+- Jangan pakai Git LFS: GitHub Pages tidak menyajikan file LFS.
+
+> Kalau total video nanti membengkak (misal > 100 MB), pindahkan ke
+> YouTube *unlisted* / Vimeo atau hosting video sendiri.
 
 ### Portofolio desain
 

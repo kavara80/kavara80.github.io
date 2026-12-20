@@ -475,7 +475,7 @@
       el.setAttribute("allow", "accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture; fullscreen");
       el.setAttribute("allowfullscreen", "");
       el.setAttribute("title", titleText || "Video");
-    } else if (/\.(mp4|webm|mov)(\?|$)/i.test(url)) {
+    } else if (/\.(mp4|m4v|webm|mov)(\?|$)/i.test(url)) {
       el = document.createElement("video");
       el.src = url;
       el.controls = true;

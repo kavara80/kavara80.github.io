@@ -2,14 +2,14 @@
    sw.js — offline shell
    Hanya didaftarkan di production (https), lihat main.js
    ========================================================= */
-var CACHE = "kavara-portfolio-v7";
+var CACHE = "kavara-portfolio-v9";
 
 var SHELL = [
   "./",
   "index.html",
-  "css/style.css?v=7",
-  "js/main.js?v=7",
-  "js/i18n.js?v=7",
+  "css/style.css?v=9",
+  "js/main.js?v=9",
+  "js/i18n.js?v=9",
   "manifest.webmanifest",
   "assets/favicon.svg",
   "assets/icon-192.png",
@@ -74,6 +74,10 @@ self.addEventListener("fetch", function (event) {
     );
     return;
   }
+
+  // Video lokal: biarkan browser ambil langsung (Range request + file besar
+  // tidak cocok dengan Cache Storage dan bikin cache cepat penuh).
+  if (/\/assets\/videos\//.test(url.pathname)) return;
 
   // Aset: tampilkan cache dulu, tapi tetap ambil versi baru di belakang
   // (stale-while-revalidate) supaya update CSS/JS/gambar tidak tertahan.
