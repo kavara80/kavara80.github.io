@@ -75,7 +75,7 @@ yang memang hanya didaftarkan di HTTPS).
 ### Menambah project
 
 Duplikat satu `<article class="card">` di `index.html`, sesuaikan `data-category`
-(`video` / `social` / `design`), gambar, judul, deskripsi, dan isi
+(`video` / `design`), gambar, judul, deskripsi, dan isi
 `<template class="project-detail">`. Tambahkan key `p7.*` di `js/i18n.js` (dua bahasa).
 
 ### Portofolio video

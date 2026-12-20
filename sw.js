@@ -2,14 +2,14 @@
    sw.js — offline shell
    Hanya didaftarkan di production (https), lihat main.js
    ========================================================= */
-var CACHE = "kavara-portfolio-v6";
+var CACHE = "kavara-portfolio-v7";
 
 var SHELL = [
   "./",
   "index.html",
-  "css/style.css?v=6",
-  "js/main.js?v=6",
-  "js/i18n.js?v=6",
+  "css/style.css?v=7",
+  "js/main.js?v=7",
+  "js/i18n.js?v=7",
   "manifest.webmanifest",
   "assets/favicon.svg",
   "assets/icon-192.png",
@@ -23,11 +23,8 @@ var SHELL = [
   "assets/fonts/LEMONMILK-Regular.otf",
   "assets/fonts/LEMONMILK-Medium.otf",
   "assets/fonts/LEMONMILK-Bold.otf",
-  "assets/projects/wcc.svg",
   "assets/projects/wedding-edit.svg",
   "assets/projects/wedding-video.svg",
-  "assets/projects/wedding-content.svg",
-  "assets/projects/social-content.svg",
   "assets/projects/graphic-design.svg"
 ];
 

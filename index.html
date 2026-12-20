@@ -55,7 +55,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-<link rel="stylesheet" href="css/style.css?v=6" />
+<link rel="stylesheet" href="css/style.css?v=7" />
 
 <script type="application/ld+json">
 {
@@ -348,39 +348,10 @@
     <div class="filters reveal" role="group" aria-label="Filter project">
       <button class="chip is-active" type="button" data-filter="all" data-i18n="projects.all">Semua</button>
       <button class="chip" type="button" data-filter="video" data-i18n="projects.video">Video</button>
-      <button class="chip" type="button" data-filter="social" data-i18n="projects.social">Sosial Media</button>
       <button class="chip" type="button" data-filter="design" data-i18n="projects.design">Desain</button>
     </div>
 
     <div class="projects" id="projectGrid">
-      <!-- ===== Project 1 ===== -->
-      <article class="card reveal" data-category="social">
-        <button class="card__thumb" type="button" data-lightbox="assets/projects/wcc.svg" data-caption="WCC — Social Media Account Development">
-          <img src="assets/projects/wcc.svg" alt="Mockup feed Instagram akun WCC" loading="lazy" width="800" height="500" />
-          <span class="card__zoom" aria-hidden="true">⤢</span>
-        </button>
-        <div class="card__body">
-          <div class="card__meta"><span class="tag" data-i18n="projects.social">Sosial Media</span><span class="card__year">2025</span></div>
-          <h3 class="card__title"><button class="card__title-btn" type="button" data-open-project="p1">WCC — Social Media Account Development</button></h3>
-          <p class="card__desc" data-i18n="p1.d">Membangun akun Wedding Content Creator dari nol sampai punya identitas dan audiens.</p>
-          <ul class="tags"><li>Instagram</li><li>Content Plan</li><li>Branding</li></ul>
-          <div class="card__actions">
-            <button class="link-btn" type="button" data-open-project="p1" data-i18n="projects.detail">Detail</button>
-          </div>
-        </div>
-        <template class="project-detail">
-          <p data-i18n="p1.long">Dipercaya mengelola akun Wedding Content Creator: menyusun identitas visual, merencanakan konten, dan menjaga konsistensi posting sampai akun berkembang dari nol.</p>
-          <p class="detail__label" data-i18n="modal.role">Peran</p>
-          <p data-i18n="p1.role">Social Media Manager</p>
-          <p class="detail__label" data-i18n="modal.features">Yang dikerjakan</p>
-          <ul class="detail__list">
-            <li data-i18n="p1.f1">Perencanaan konten dan kalender posting</li>
-            <li data-i18n="p1.f2">Identitas visual feed yang konsisten</li>
-            <li data-i18n="p1.f3">Pengembangan akun dari nol sampai berkembang</li>
-          </ul>
-        </template>
-      </article>
-
       <!-- ===== Project 2 ===== -->
       <article class="card reveal" data-category="video">
         <button class="card__thumb" type="button" data-lightbox="assets/projects/wedding-edit.svg" data-caption="Wedding Video Editing">
@@ -433,62 +404,6 @@
             <li data-i18n="p3.f1">Setup kamera dan audio sebelum acara</li>
             <li data-i18n="p3.f2">Pengambilan gambar acara dan portrait</li>
             <li data-i18n="p3.f3">Koordinasi dengan tim dan klien</li>
-          </ul>
-        </template>
-      </article>
-
-      <!-- ===== Project 4 ===== -->
-      <article class="card reveal" data-category="social">
-        <button class="card__thumb" type="button" data-lightbox="assets/projects/wedding-content.svg" data-caption="Wedding Content Creation">
-          <img src="assets/projects/wedding-content.svg" alt="Tiga frame konten wedding vertikal" loading="lazy" width="800" height="500" />
-          <span class="card__zoom" aria-hidden="true">⤢</span>
-        </button>
-        <div class="card__body">
-          <div class="card__meta"><span class="tag" data-i18n="projects.social">Sosial Media</span><span class="card__year">2026</span></div>
-          <h3 class="card__title"><button class="card__title-btn" type="button" data-open-project="p4">Wedding Content Creation</button></h3>
-          <p class="card__desc" data-i18n="p4.d">Konten wedding siap posting: behind the scene, reels, dan highlight.</p>
-          <ul class="tags"><li>Reels</li><li>TikTok</li><li>Wedding</li></ul>
-          <div class="card__actions">
-            <button class="link-btn" type="button" data-open-project="p4" data-i18n="projects.detail">Detail</button>
-          </div>
-        </div>
-        <template class="project-detail">
-          <p data-i18n="p4.long">Membuat konten pendek dari momen wedding — dari behind the scene sampai highlight — supaya pasangan punya cerita yang bisa langsung dibagikan.</p>
-          <p class="detail__label" data-i18n="modal.role">Peran</p>
-          <p data-i18n="p4.role">Content Creator</p>
-          <p class="detail__label" data-i18n="modal.features">Yang dikerjakan</p>
-          <ul class="detail__list">
-            <li data-i18n="p4.f1">Konsep konten vertikal untuk reels dan TikTok</li>
-            <li data-i18n="p4.f2">Editing cepat untuk kebutuhan harian</li>
-            <li data-i18n="p4.f3">Paket konten siap posting</li>
-          </ul>
-        </template>
-      </article>
-
-      <!-- ===== Project 5 ===== -->
-      <article class="card reveal" data-category="social">
-        <button class="card__thumb" type="button" data-lightbox="assets/projects/social-content.svg" data-caption="Social Media Content Production">
-          <img src="assets/projects/social-content.svg" alt="Grid konten media sosial dengan ikon play" loading="lazy" width="800" height="500" />
-          <span class="card__zoom" aria-hidden="true">⤢</span>
-        </button>
-        <div class="card__body">
-          <div class="card__meta"><span class="tag" data-i18n="projects.social">Sosial Media</span><span class="card__year">2025</span></div>
-          <h3 class="card__title"><button class="card__title-btn" type="button" data-open-project="p5">Social Media Content Production</button></h3>
-          <p class="card__desc" data-i18n="p5.d">Produksi konten rutin untuk kebutuhan feed, story, dan reels.</p>
-          <ul class="tags"><li>Content</li><li>Editing</li><li>Scheduling</li></ul>
-          <div class="card__actions">
-            <button class="link-btn" type="button" data-open-project="p5" data-i18n="projects.detail">Detail</button>
-          </div>
-        </div>
-        <template class="project-detail">
-          <p data-i18n="p5.long">Produksi konten berkelanjutan: merancang tema, mengambil gambar, mengedit, lalu menyiapkan caption supaya akun tetap aktif dan konsisten.</p>
-          <p class="detail__label" data-i18n="modal.role">Peran</p>
-          <p data-i18n="p5.role">Content Creator &amp; Editor</p>
-          <p class="detail__label" data-i18n="modal.features">Yang dikerjakan</p>
-          <ul class="detail__list">
-            <li data-i18n="p5.f1">Produksi konten secara batch</li>
-            <li data-i18n="p5.f2">Editing dan penyesuaian format per platform</li>
-            <li data-i18n="p5.f3">Caption dan penjadwalan posting</li>
           </ul>
         </template>
       </article>
@@ -710,7 +625,7 @@
 
 <div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
 
-<script src="js/i18n.js?v=6" defer></script>
-<script src="js/main.js?v=6" defer></script>
+<script src="js/i18n.js?v=7" defer></script>
+<script src="js/main.js?v=7" defer></script>
 </body>
 </html>

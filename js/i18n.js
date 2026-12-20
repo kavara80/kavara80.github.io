@@ -63,17 +63,15 @@
       "projects.subtitle": "Sebagian pekerjaan yang saya pegang dari brief sampai hasil akhir.",
       "projects.all": "Semua",
       "projects.video": "Video",
-      "projects.social": "Sosial Media",
+
       "projects.design": "Desain",
       "projects.detail": "Detail",
       "projects.empty": "Tidak ada karya di kategori ini.",
 
-      "p1.d": "Membangun akun Wedding Content Creator dari nol sampai punya identitas dan audiens.",
-      "p1.long": "Dipercaya mengelola akun Wedding Content Creator: menyusun identitas visual, merencanakan konten, dan menjaga konsistensi posting sampai akun berkembang dari nol.",
-      "p1.role": "Social Media Manager",
-      "p1.f1": "Perencanaan konten dan kalender posting",
-      "p1.f2": "Identitas visual feed yang konsisten",
-      "p1.f3": "Pengembangan akun dari nol sampai berkembang",
+
+
+
+
 
       "p2.d": "Editing video wedding: alur cerita, color grading, dan sinkronisasi musik.",
       "p2.long": "Mengolah footage wedding jadi film pendek yang enak ditonton: memilih momen, menyusun alur, memberi color grading, dan menyelaraskan musik dengan tempo cerita.",
@@ -89,19 +87,15 @@
       "p3.f2": "Pengambilan gambar acara dan portrait",
       "p3.f3": "Koordinasi dengan tim dan klien",
 
-      "p4.d": "Konten wedding siap posting: behind the scene, reels, dan highlight.",
-      "p4.long": "Membuat konten pendek dari momen wedding — dari behind the scene sampai highlight — supaya pasangan punya cerita yang bisa langsung dibagikan.",
-      "p4.role": "Content Creator",
-      "p4.f1": "Konsep konten vertikal untuk reels dan TikTok",
-      "p4.f2": "Editing cepat untuk kebutuhan harian",
-      "p4.f3": "Paket konten siap posting",
 
-      "p5.d": "Produksi konten rutin untuk kebutuhan feed, story, dan reels.",
-      "p5.long": "Produksi konten berkelanjutan: merancang tema, mengambil gambar, mengedit, lalu menyiapkan caption supaya akun tetap aktif dan konsisten.",
-      "p5.role": "Content Creator & Editor",
-      "p5.f1": "Produksi konten secara batch",
-      "p5.f2": "Editing dan penyesuaian format per platform",
-      "p5.f3": "Caption dan penjadwalan posting",
+
+
+
+
+
+
+
+
 
       "p6.d": "Desain grafis untuk kebutuhan promosi dan identitas visual.",
       "p6.long": "Mengerjakan desain pendukung: poster, feed Instagram, dan materi promosi dengan gaya yang menyesuaikan kebutuhan brand.",
@@ -228,17 +222,15 @@
       "projects.subtitle": "Some of the work I carried from brief to final result.",
       "projects.all": "All",
       "projects.video": "Video",
-      "projects.social": "Social Media",
+
       "projects.design": "Design",
       "projects.detail": "Details",
       "projects.empty": "No work in this category.",
 
-      "p1.d": "Building a Wedding Content Creator account from zero into a clear identity with an audience.",
-      "p1.long": "Trusted to run a Wedding Content Creator account: shaping the visual identity, planning content, and keeping posting consistent as the account grew from zero.",
-      "p1.role": "Social Media Manager",
-      "p1.f1": "Content planning and posting calendar",
-      "p1.f2": "Consistent visual identity for the feed",
-      "p1.f3": "Growing the account from zero",
+
+
+
+
 
       "p2.d": "Wedding video editing: story flow, colour grading, and music sync.",
       "p2.long": "Shaping wedding footage into a short film that is easy to watch: picking the moments, building the flow, grading the colour, and matching the music to the story's tempo.",
@@ -254,19 +246,15 @@
       "p3.f2": "Event and portrait coverage",
       "p3.f3": "Coordinating with the team and client",
 
-      "p4.d": "Wedding content ready to post: behind the scenes, reels, and highlights.",
-      "p4.long": "Creating short-form content from wedding moments — from behind the scenes to the highlight — so the couple has a story they can share right away.",
-      "p4.role": "Content Creator",
-      "p4.f1": "Vertical content concepts for reels and TikTok",
-      "p4.f2": "Fast editing for daily needs",
-      "p4.f3": "A ready-to-post content package",
 
-      "p5.d": "Regular content production for feed, story, and reels.",
-      "p5.long": "Ongoing content production: setting the theme, shooting, editing, and preparing captions so the account stays active and consistent.",
-      "p5.role": "Content Creator & Editor",
-      "p5.f1": "Batch content production",
-      "p5.f2": "Editing and format adjustments per platform",
-      "p5.f3": "Captions and posting schedule",
+
+
+
+
+
+
+
+
 
       "p6.d": "Graphic design for promotion and visual identity.",
       "p6.long": "Supporting design work: posters, Instagram feeds, and promo material in a style that fits each brand.",
