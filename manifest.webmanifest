@@ -8,8 +8,8 @@
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#060A14",
-  "theme_color": "#060A14",
+  "background_color": "#03060F",
+  "theme_color": "#03060F",
   "categories": ["portfolio", "video", "design", "social"],
   "icons": [
     {

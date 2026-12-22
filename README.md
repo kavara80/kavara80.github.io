@@ -20,10 +20,11 @@ yang memang hanya didaftarkan di HTTPS).
 
 ```
 ├── index.html              # markup + konten
-├── css/style.css           # token, layout, tema, komponen
+├── css/style.css           # token, layout, tema, komponen, animasi VFX
 ├── js/
-│   ├── main.js             # nav, tema, bahasa, palette, filter, modal, form
-│   └── i18n.js             # kamus ID/EN + frasa typing
+│   ├── i18n.js             # kamus ID/EN + frasa typing
+│   ├── vfx3d.js            # engine WebGL 3D models & GLSL shader VFX murni
+│   └── main.js             # nav, tema, aksen, kinetic text, palette, modal, form
 ├── assets/
 │   ├── avatar.jpg          # foto profil (dari CV)
 │   ├── bg-hero.jpg         # latar langit malam di hero (1120×530)
@@ -260,9 +261,9 @@ di bagian atas `css/style.css`.
 CSS/JS di-*cache* oleh service worker, jadi setiap kali mengubah
 `css/style.css` atau file di `js/`:
 
-1. Naikkan angka versi di `index.html` — `css/style.css?v=9` → `?v=10`
-   (sama untuk `js/i18n.js` dan `js/main.js`).
-2. Naikkan `CACHE = "kavara-portfolio-v9"` di `sw.js` → `v10`.
+1. Naikkan angka versi di `index.html` — `css/style.css?v=11` → `?v=12`
+   (sama untuk `js/i18n.js`, `js/vfx3d.js`, dan `js/main.js`).
+2. Naikkan `CACHE = "kavara-portfolio-v11"` di `sw.js` → `v12`.
 3. Kalau ada aset gambar/font baru, tambahkan juga ke array `SHELL` di `sw.js`.
 
 Kalau langkah ini dilewati, pengunjung lama bisa melihat campuran CSS lama

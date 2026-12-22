@@ -2,14 +2,15 @@
    sw.js — offline shell
    Hanya didaftarkan di production (https), lihat main.js
    ========================================================= */
-var CACHE = "kavara-portfolio-v10";
+var CACHE = "kavara-portfolio-v12";
 
 var SHELL = [
   "./",
   "index.html",
-  "css/style.css?v=10",
-  "js/main.js?v=10",
-  "js/i18n.js?v=10",
+  "css/style.css?v=12",
+  "js/i18n.js?v=12",
+  "js/vfx3d.js?v=12",
+  "js/main.js?v=12",
   "manifest.webmanifest",
   "assets/favicon.svg",
   "assets/icon-192.png",

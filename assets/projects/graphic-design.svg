@@ -1,57 +1,119 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Mockup poster dan palet warna desain grafis">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="Mockup poster editorial dan palet warna desain grafis">
   <defs>
     <linearGradient id="gdBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#090F1C"/><stop offset="1" stop-color="#111E36"/>
+      <stop offset="0" stop-color="#050914"/>
+      <stop offset=".55" stop-color="#0B152C"/>
+      <stop offset="1" stop-color="#111C3D"/>
     </linearGradient>
-    <linearGradient id="gdPoster" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#3B6CF6"/><stop offset="1" stop-color="#0B1B3A"/>
+    <radialGradient id="gdGlow1" cx=".3" cy=".35" r=".5">
+      <stop offset="0" stop-color="#4F7BFF" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#4F7BFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gdGlow2" cx=".78" cy=".65" r=".45">
+      <stop offset="0" stop-color="#67E8F9" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#67E8F9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gdCardA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3B6CF6"/>
+      <stop offset=".55" stop-color="#1D3A8A"/>
+      <stop offset="1" stop-color="#091534"/>
     </linearGradient>
-    <linearGradient id="gdPoster2" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#7CE8FF"/><stop offset="1" stop-color="#1B4F8A"/>
+    <linearGradient id="gdCardB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#67E8F9" stop-opacity=".85"/>
+      <stop offset=".5" stop-color="#4F7BFF" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity=".6"/>
     </linearGradient>
+    <linearGradient id="gdOrb" x1=".2" y1=".1" x2=".9" y2=".9">
+      <stop offset="0" stop-color="#67E8F9"/>
+      <stop offset=".6" stop-color="#4F7BFF"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <filter id="gdShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="26" stdDeviation="24" flood-color="#02040A" flood-opacity=".75"/>
+    </filter>
   </defs>
 
-  <rect width="800" height="500" fill="url(#gdBg)"/>
-  <g opacity=".06" stroke="#7CE8FF">
-    <path d="M0 250h800M400 0v500"/>
+  <rect width="1600" height="1000" fill="url(#gdBg)"/>
+  <rect width="1600" height="1000" fill="url(#gdGlow1)"/>
+  <rect width="1600" height="1000" fill="url(#gdGlow2)"/>
+
+  <!-- subtle architectural grid -->
+  <g stroke="#67E8F9" stroke-opacity=".07" stroke-width="1">
+    <path d="M0 200h1600M0 400h1600M0 600h1600M0 800h1600"/>
+    <path d="M200 0v1000M400 0v1000M600 0v1000M800 0v1000M1000 0v1000M1200 0v1000M1400 0v1000"/>
   </g>
 
-  <!-- back poster -->
-  <rect x="404" y="86" width="250" height="330" rx="8" fill="url(#gdPoster2)" opacity=".35" transform="rotate(6 529 251)"/>
-
-  <!-- main poster -->
-  <g>
-    <rect x="120" y="60" width="270" height="360" rx="10" fill="url(#gdPoster)" stroke="#4C7BFF"/>
-    <circle cx="255" cy="180" r="62" fill="#7CE8FF" opacity=".22"/>
-    <circle cx="255" cy="180" r="62" fill="none" stroke="#7CE8FF" stroke-width="1.5" opacity=".5"/>
-    <text x="150" y="132" font-family="Helvetica, Arial, sans-serif" font-size="11" letter-spacing="3" fill="#BFD6FF">POSTER</text>
-    <text x="150" y="290" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#EAEEF7">Aa</text>
-    <rect x="150" y="312" width="150" height="6" rx="3" fill="#EAEEF7" opacity=".55"/>
-    <rect x="150" y="328" width="104" height="6" rx="3" fill="#EAEEF7" opacity=".28"/>
-    <rect x="150" y="344" width="126" height="6" rx="3" fill="#EAEEF7" opacity=".18"/>
-    <text x="150" y="392" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#BFD6FF" opacity=".8">2024 · CREATIVE</text>
+  <!-- crop marks -->
+  <g stroke="#67E8F9" stroke-opacity=".35" stroke-width="2" fill="none">
+    <path d="M84 116V84h32M1516 116V84h-32M84 884v32h32M1516 884v32h-32"/>
   </g>
 
-  <!-- swatches -->
-  <g>
-    <rect x="470" y="300" width="46" height="46" rx="8" fill="#3B6CF6"/>
-    <rect x="524" y="300" width="46" height="46" rx="8" fill="#7CE8FF"/>
-    <rect x="578" y="300" width="46" height="46" rx="8" fill="#24479E"/>
-    <rect x="632" y="300" width="46" height="46" rx="8" fill="#EAEEF7"/>
-    <text x="470" y="372" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#8FA0BE">Palet warna</text>
-    <text x="470" y="392" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#6B7893">Royal blue · Cyan</text>
+  <!-- back rotated glass poster -->
+  <g transform="rotate(7 890 490)" filter="url(#gdShadow)">
+    <rect x="640" y="150" width="470" height="660" rx="22" fill="#0E1933" fill-opacity=".86" stroke="url(#gdCardB)" stroke-width="2"/>
+    <rect x="688" y="204" width="374" height="290" rx="14" fill="url(#gdCardB)" fill-opacity=".22"/>
+    <circle cx="875" cy="349" r="96" fill="none" stroke="#67E8F9" stroke-opacity=".55" stroke-width="2" stroke-dasharray="8 8"/>
+    <circle cx="875" cy="349" r="64" fill="url(#gdOrb)" fill-opacity=".42"/>
+    <rect x="688" y="540" width="220" height="14" rx="7" fill="#EAEEF7" fill-opacity=".45"/>
+    <rect x="688" y="572" width="310" height="10" rx="5" fill="#EAEEF7" fill-opacity=".2"/>
+    <rect x="688" y="598" width="260" height="10" rx="5" fill="#EAEEF7" fill-opacity=".14"/>
+    <text x="688" y="748" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="4" fill="#67E8F9" opacity=".8">VISUAL SYSTEM · 02</text>
   </g>
 
-  <!-- type specimen -->
-  <g>
-    <text x="470" y="200" font-family="Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="#EAEEF7" opacity=".9">Aa</text>
-    <text x="470" y="228" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#8FA0BE">Tipografi &amp; komposisi</text>
+  <!-- main editorial poster -->
+  <g filter="url(#gdShadow)">
+    <rect x="200" y="110" width="520" height="740" rx="24" fill="url(#gdCardA)" stroke="#67E8F9" stroke-opacity=".55" stroke-width="2"/>
+    <rect x="236" y="146" width="448" height="668" rx="16" fill="none" stroke="#FFFFFF" stroke-opacity=".12" stroke-width="1"/>
+
+    <text x="268" y="208" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="6" fill="#A5F3FC">KAVARA STUDIO</text>
+    <circle cx="634" cy="200" r="9" fill="#67E8F9"/>
+
+    <!-- luminous orb -->
+    <circle cx="460" cy="390" r="134" fill="url(#gdOrb)" fill-opacity=".28"/>
+    <circle cx="460" cy="390" r="134" fill="none" stroke="#67E8F9" stroke-opacity=".65" stroke-width="2"/>
+    <circle cx="460" cy="390" r="88" fill="url(#gdOrb)" fill-opacity=".72"/>
+    <path d="M402 390a72 72 0 1 0 92-69 58 58 0 1 1-92 69Z" fill="#050914" fill-opacity=".42"/>
+
+    <text x="268" y="616" font-family="Inter, Helvetica, Arial, sans-serif" font-size="96" font-weight="700" letter-spacing="-2" fill="#F8FAFC">Aa</text>
+    <text x="410" y="608" font-family="Inter, Helvetica, Arial, sans-serif" font-size="28" font-weight="600" letter-spacing="3" fill="#BAE6FD">DISPLAY</text>
+    <rect x="268" y="646" width="320" height="10" rx="5" fill="#F8FAFC" fill-opacity=".65"/>
+    <rect x="268" y="674" width="230" height="8" rx="4" fill="#F8FAFC" fill-opacity=".3"/>
+    <rect x="268" y="698" width="275" height="8" rx="4" fill="#F8FAFC" fill-opacity=".2"/>
+
+    <line x1="268" y1="744" x2="652" y2="744" stroke="#FFFFFF" stroke-opacity=".16"/>
+    <text x="268" y="782" font-family="ui-monospace, monospace" font-size="18" letter-spacing="3" fill="#BAE6FD" opacity=".85">2024 // POSTER &amp; FEED</text>
+    <text x="580" y="782" font-family="ui-monospace, monospace" font-size="18" fill="#67E8F9">01/03</text>
   </g>
 
-  <!-- pen tool hint -->
-  <g opacity=".8">
-    <path d="M96 448h608" stroke="#2A3D63" stroke-width="1"/>
-    <circle cx="120" cy="448" r="4" fill="#7CE8FF"/>
-    <circle cx="680" cy="448" r="4" fill="#3B6CF6"/>
+  <!-- right floating HUD card: palette + typography -->
+  <g filter="url(#gdShadow)">
+    <rect x="980" y="210" width="440" height="580" rx="24" fill="#0B1328" fill-opacity=".9" stroke="#4F7BFF" stroke-opacity=".45" stroke-width="2"/>
+    <text x="1028" y="274" font-family="ui-monospace, monospace" font-size="18" letter-spacing="4" fill="#67E8F9">BRAND TOKENS</text>
+    <text x="1028" y="388" font-family="Inter, Helvetica, Arial, sans-serif" font-size="112" font-weight="700" fill="#F8FAFC">Aa</text>
+    <text x="1190" y="352" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#CBD5E1">Typography</text>
+    <text x="1190" y="384" font-family="ui-monospace, monospace" font-size="18" fill="#64748B">&amp; Grid Layout</text>
+
+    <line x1="1028" y1="438" x2="1372" y2="438" stroke="#FFFFFF" stroke-opacity=".1"/>
+
+    <!-- swatches -->
+    <g>
+      <rect x="1028" y="480" width="76" height="76" rx="14" fill="#4F7BFF"/>
+      <rect x="1120" y="480" width="76" height="76" rx="14" fill="#67E8F9"/>
+      <rect x="1212" y="480" width="76" height="76" rx="14" fill="#A78BFA"/>
+      <rect x="1304" y="480" width="76" height="76" rx="14" fill="#F8FAFC"/>
+      <text x="1028" y="600" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#E2E8F0">Color System</text>
+      <text x="1028" y="632" font-family="ui-monospace, monospace" font-size="17" fill="#94A3B8">#4F7BFF · #67E8F9 · #A78BFA</text>
+    </g>
+
+    <!-- pen tool / bezier curve -->
+    <g>
+      <path d="M1032 720 C1120 660, 1270 770, 1368 696" fill="none" stroke="#67E8F9" stroke-width="2.5"/>
+      <line x1="1032" y1="720" x2="1120" y2="660" stroke="#4F7BFF" stroke-opacity=".6" stroke-width="1.5" stroke-dasharray="5 5"/>
+      <line x1="1270" y1="770" x2="1368" y2="696" stroke="#A78BFA" stroke-opacity=".6" stroke-width="1.5" stroke-dasharray="5 5"/>
+      <circle cx="1032" cy="720" r="6" fill="#67E8F9"/>
+      <circle cx="1120" cy="660" r="5" fill="#0B1328" stroke="#4F7BFF" stroke-width="2"/>
+      <circle cx="1270" cy="770" r="5" fill="#0B1328" stroke="#A78BFA" stroke-width="2"/>
+      <circle cx="1368" cy="696" r="6" fill="#A78BFA"/>
+    </g>
   </g>
 </svg>

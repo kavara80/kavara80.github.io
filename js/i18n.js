@@ -1,6 +1,6 @@
 /* =========================================================
    i18n.js — kamus ID/EN
-   Semua kunci yang dipakai index.html + pesan runtime
+   Semua kunci yang dipakai index.html + pesan runtime + 3D Studio
    ========================================================= */
 (function () {
   "use strict";
@@ -16,27 +16,38 @@
       "nav.experience": "Pengalaman",
       "nav.contact": "Kontak",
       "nav.palette": "Buka command palette",
+      "nav.vfx": "Nyalakan / matikan efek 3D & VFX",
+      "nav.accent": "Ganti aksen warna",
       "nav.lang": "Ganti bahasa",
       "nav.theme": "Ganti tema",
       "nav.menu": "Buka menu",
 
       "hero.badge": "Freelance · Open to Projects",
+      "hero.hudMode": "RAW 24FPS · PTK",
       "hero.greeting": "Halo, saya",
       "hero.roleSr": "Video Editor",
       "hero.tagline": "Saya merangkai momen jadi cerita lewat visual — video wedding, konten media sosial, dan desain yang bikin orang berhenti scroll.",
       "hero.ctaProjects": "Lihat Karya",
       "hero.ctaCv": "Download CV",
-      "hero.reel": "Lihat showreel",
+      "hero.reel": "Instagram Showreel",
       "hero.reelTitle": "Showreel 2026",
       "hero.reelCta": "Tonton",
       "hero.scroll": "Scroll",
+
+      "stage.live": "3D STUDIO AKTIF",
+      "stage.hint": "Geser 360°",
+      "stage.rig": "Cinema Rig",
+      "stage.clapper": "Clapper",
+      "stage.lunar": "Lunar Core",
+      "stage.explode": "Explode",
+      "stage.reset": "Reset sudut 3D",
 
       "stats.years": "Tahun pengalaman",
       "stats.services": "Layanan kreatif",
       "stats.brands": "Akun dibangun dari nol",
       "stats.response": "Jam waktu respons",
 
-      "about.kicker": "Tentang",
+      "about.kicker": "01 // Tentang",
       "about.title": "Momen lewat, cerita tinggal.",
       "about.p1": "Saya Ardinuari Angga Chavara — video editor dan videographer yang berfokus pada konten visual, khususnya video wedding dan media sosial. Saya terbiasa mengedit video, mengolah footage, dan membuat desain sesuai kebutuhan.",
       "about.p2": "Saya juga dipercaya mengelola akun media sosial: merencanakan konten, menjaga konsistensi, dan membangun akun dari nol. Selalu terbuka untuk mempelajari hal baru dan mengembangkan kreativitas di setiap proyek.",
@@ -47,10 +58,12 @@
       "about.focusVal": "Video Editing & Content Creation",
       "about.status": "Status",
       "about.statusVal": "Freelance / Open to Projects",
+      "about.emblem": "3D GIMBAL CORE",
 
-      "skills.kicker": "Keahlian",
+      "skills.kicker": "02 // Keahlian",
       "skills.title": "Yang saya kerjakan tiap hari.",
       "skills.subtitle": "Bukan daftar panjang — hanya hal yang benar-benar saya pegang dari brief sampai hasil akhir.",
+      "skills.prismLabel": "REACTIVE 3D PRISM",
       "skills.video": "Penyuntingan video wedding, reels, dan konten media sosial.",
       "skills.videography": "Pengambilan gambar, komposisi, dan pencahayaan di lapangan.",
       "skills.content": "Ide, konsep, sampai eksekusi konten yang relatable.",
@@ -58,20 +71,20 @@
       "skills.social": "Perencanaan konten, jadwal posting, dan pengembangan akun.",
       "skills.wedding": "Konten wedding: behind the scene sampai highlight.",
 
-      "projects.kicker": "Karya",
+      "projects.kicker": "03 // Karya",
       "projects.title": "Karya pilihan.",
       "projects.subtitle": "Sebagian pekerjaan yang saya pegang dari brief sampai hasil akhir.",
       "projects.all": "Semua",
       "projects.video": "Video",
-
       "projects.design": "Desain",
-      "projects.detail": "Detail",
+      "projects.detail": "Buka Proyek",
       "projects.empty": "Tidak ada karya di kategori ini.",
-
-
-
-
-
+      "projects.formatVideo": "1080P · MP4",
+      "projects.formatDesign": "DESAIN · VECTOR",
+      "cursor.play": "PUTAR",
+      "cursor.zoom": "LIHAT",
+      "cursor.open": "BUKA",
+      "cursor.drag": "PUTAR 3D",
 
       "p2.d": "Editing video wedding: alur cerita, color grading, dan sinkronisasi musik.",
       "p2.long": "Mengolah footage wedding jadi film pendek yang enak ditonton: memilih momen, menyusun alur, memberi color grading, dan menyelaraskan musik dengan tempo cerita.",
@@ -87,16 +100,6 @@
       "p3.f2": "Pengambilan gambar acara dan portrait",
       "p3.f3": "Koordinasi dengan tim dan klien",
 
-
-
-
-
-
-
-
-
-
-
       "p6.d": "Desain grafis untuk kebutuhan promosi dan identitas visual.",
       "p6.long": "Mengerjakan desain pendukung: poster, feed Instagram, dan materi promosi dengan gaya yang menyesuaikan kebutuhan brand.",
       "p6.role": "Graphic Designer",
@@ -109,8 +112,8 @@
       "modal.close": "Tutup",
       "lightbox.close": "Tutup",
 
-      "exp.kicker": "Perjalanan",
-      "exp.title": "Pengalaman.",
+      "exp.kicker": "04 // Perjalanan",
+      "exp.title": "Timeline pengalaman.",
       "exp.subtitle": "Dari sekolah sampai dipercaya mengelola akun brand.",
       "exp1.role": "Video Editor & Designer",
       "exp1.period": "2023 — 2026",
@@ -125,7 +128,7 @@
       "exp3.company": "WCC",
       "exp3.desc": "Dipercaya mengelola akun Wedding Content Creator dan mengembangkannya dari nol sampai akun tersebut berkembang.",
 
-      "contact.kicker": "Kontak",
+      "contact.kicker": "05 // Kontak",
       "contact.title": "Punya momen? Mari jadi cerita.",
       "contact.subtitle": "Terbuka untuk project freelance — video wedding, konten media sosial, desain, sampai pengelolaan akun.",
       "contact.email": "Email",
@@ -143,18 +146,27 @@
       "contact.cv": "CV",
 
       "footer.rights": "Semua hak dilindungi.",
-      "footer.built": "Dibangun dengan HTML, CSS, dan JavaScript murni.",
+      "footer.built": "HTML, CSS, JS & WebGL 3D murni.",
 
-      "palette.placeholder": "Cari halaman atau aksi...",
+      "palette.placeholder": "Cari halaman, model 3D, tema, atau aksi...",
       "palette.empty": "Tidak ada hasil.",
       "palette.hint": "↑↓ navigasi · ↵ pilih · esc tutup",
-      "palette.theme": "Ganti tema",
-      "palette.lang": "Ganti bahasa",
+      "palette.theme": "Ganti mode gelap / terang",
+      "palette.vfx": "Nyalakan / matikan efek 3D & VFX",
+      "palette.accentCrescent": "Tema: Crescent Cyan (Default)",
+      "palette.accentNebula": "Tema: Nebula Violet",
+      "palette.accentCinema": "Tema: Cinema Teal & Gold",
+      "palette.lang": "Ganti bahasa (ID / EN)",
       "palette.top": "Kembali ke atas",
 
       "toast.copied": "Email disalin ke clipboard.",
       "toast.copyFail": "Gagal menyalin. Email: ",
       "toast.mail": "Membuka aplikasi email...",
+      "toast.vfxOn": "3D & Shader VFX diaktifkan",
+      "toast.vfxOff": "Mode hemat baterai (VFX dijeda)",
+      "toast.accentCrescent": "Aksen tema: Crescent Cyan",
+      "toast.accentNebula": "Aksen tema: Nebula Violet",
+      "toast.accentCinema": "Aksen tema: Cinema Teal & Gold",
 
       "form.errName": "Nama minimal 2 karakter.",
       "form.errEmail": "Masukkan alamat email yang valid.",
@@ -175,27 +187,38 @@
       "nav.experience": "Experience",
       "nav.contact": "Contact",
       "nav.palette": "Open command palette",
+      "nav.vfx": "Toggle 3D & VFX engine",
+      "nav.accent": "Switch color accent",
       "nav.lang": "Change language",
       "nav.theme": "Change theme",
       "nav.menu": "Open menu",
 
       "hero.badge": "Freelance · Open to Projects",
+      "hero.hudMode": "RAW 24FPS · PTK",
       "hero.greeting": "Hello, I'm",
       "hero.roleSr": "Video Editor",
       "hero.tagline": "I turn moments into stories through visuals — wedding films, social content, and design that makes people stop scrolling.",
       "hero.ctaProjects": "View Work",
       "hero.ctaCv": "Download CV",
-      "hero.reel": "Watch the showreel",
+      "hero.reel": "Instagram Showreel",
       "hero.reelTitle": "Showreel 2026",
       "hero.reelCta": "Play",
       "hero.scroll": "Scroll",
+
+      "stage.live": "3D STUDIO LIVE",
+      "stage.hint": "Drag 360°",
+      "stage.rig": "Cinema Rig",
+      "stage.clapper": "Clapper",
+      "stage.lunar": "Lunar Core",
+      "stage.explode": "Explode",
+      "stage.reset": "Reset 3D view",
 
       "stats.years": "Years of experience",
       "stats.services": "Creative services",
       "stats.brands": "Account built from zero",
       "stats.response": "Hour response time",
 
-      "about.kicker": "About",
+      "about.kicker": "01 // About",
       "about.title": "Moments pass, stories stay.",
       "about.p1": "I'm Ardinuari Angga Chavara — a video editor and videographer focused on visual content, especially wedding films and social media. I edit video, shape footage, and design whatever the project needs.",
       "about.p2": "I also manage social media accounts: planning content, keeping it consistent, and building accounts from zero. Always open to learning something new and pushing the creative further on every project.",
@@ -206,10 +229,12 @@
       "about.focusVal": "Video Editing & Content Creation",
       "about.status": "Status",
       "about.statusVal": "Freelance / Open to Projects",
+      "about.emblem": "3D GIMBAL CORE",
 
-      "skills.kicker": "Skills",
+      "skills.kicker": "02 // Skills",
       "skills.title": "What I work on every day.",
       "skills.subtitle": "Not a long list — only what I actually carry from brief to final cut.",
+      "skills.prismLabel": "REACTIVE 3D PRISM",
       "skills.video": "Wedding films, reels, and social media content.",
       "skills.videography": "Framing, composition, and lighting on location.",
       "skills.content": "Ideas, concepts, and execution that feels relatable.",
@@ -217,20 +242,20 @@
       "skills.social": "Content planning, posting schedule, and account growth.",
       "skills.wedding": "Wedding content: behind the scenes to the highlight.",
 
-      "projects.kicker": "Work",
+      "projects.kicker": "03 // Work",
       "projects.title": "Selected work.",
       "projects.subtitle": "Some of the work I carried from brief to final result.",
       "projects.all": "All",
       "projects.video": "Video",
-
       "projects.design": "Design",
-      "projects.detail": "Details",
+      "projects.detail": "Open Project",
       "projects.empty": "No work in this category.",
-
-
-
-
-
+      "projects.formatVideo": "1080P · MP4",
+      "projects.formatDesign": "DESIGN · VECTOR",
+      "cursor.play": "PLAY",
+      "cursor.zoom": "VIEW",
+      "cursor.open": "OPEN",
+      "cursor.drag": "ORBIT 3D",
 
       "p2.d": "Wedding video editing: story flow, colour grading, and music sync.",
       "p2.long": "Shaping wedding footage into a short film that is easy to watch: picking the moments, building the flow, grading the colour, and matching the music to the story's tempo.",
@@ -246,16 +271,6 @@
       "p3.f2": "Event and portrait coverage",
       "p3.f3": "Coordinating with the team and client",
 
-
-
-
-
-
-
-
-
-
-
       "p6.d": "Graphic design for promotion and visual identity.",
       "p6.long": "Supporting design work: posters, Instagram feeds, and promo material in a style that fits each brand.",
       "p6.role": "Graphic Designer",
@@ -268,8 +283,8 @@
       "modal.close": "Close",
       "lightbox.close": "Close",
 
-      "exp.kicker": "Journey",
-      "exp.title": "Experience.",
+      "exp.kicker": "04 // Journey",
+      "exp.title": "Experience timeline.",
       "exp.subtitle": "From school to being trusted with a brand's account.",
       "exp1.role": "Video Editor & Designer",
       "exp1.period": "2023 — 2026",
@@ -284,7 +299,7 @@
       "exp3.company": "WCC",
       "exp3.desc": "Trusted to manage a Wedding Content Creator account and grow it from zero until it took off.",
 
-      "contact.kicker": "Contact",
+      "contact.kicker": "05 // Contact",
       "contact.title": "Got a moment? Let's make it a story.",
       "contact.subtitle": "Open to freelance projects — wedding films, social media content, design, and account management.",
       "contact.email": "Email",
@@ -302,18 +317,27 @@
       "contact.cv": "CV",
 
       "footer.rights": "All rights reserved.",
-      "footer.built": "Built with plain HTML, CSS, and JavaScript.",
+      "footer.built": "Pure HTML, CSS, JS & WebGL 3D.",
 
-      "palette.placeholder": "Search pages or actions...",
+      "palette.placeholder": "Search pages, 3D models, themes, or actions...",
       "palette.empty": "No results.",
       "palette.hint": "↑↓ navigate · ↵ select · esc close",
-      "palette.theme": "Toggle theme",
-      "palette.lang": "Toggle language",
+      "palette.theme": "Toggle dark / light mode",
+      "palette.vfx": "Toggle 3D & VFX engine",
+      "palette.accentCrescent": "Theme: Crescent Cyan (Default)",
+      "palette.accentNebula": "Theme: Nebula Violet",
+      "palette.accentCinema": "Theme: Cinema Teal & Gold",
+      "palette.lang": "Toggle language (ID / EN)",
       "palette.top": "Back to top",
 
       "toast.copied": "Email copied to clipboard.",
       "toast.copyFail": "Copy failed. Email: ",
       "toast.mail": "Opening your email app...",
+      "toast.vfxOn": "3D & Shader VFX enabled",
+      "toast.vfxOff": "Power-saver mode (VFX paused)",
+      "toast.accentCrescent": "Accent theme: Crescent Cyan",
+      "toast.accentNebula": "Accent theme: Nebula Violet",
+      "toast.accentCinema": "Accent theme: Cinema Teal & Gold",
 
       "form.errName": "Name needs at least 2 characters.",
       "form.errEmail": "Enter a valid email address.",
